@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Build and distribution directories
+dist/
+build/
+*.spec
+*.egg-info/
+.eggs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+app_log.txt
+*.log
+temp/
+scratch/
+.pytest_cache/
+
+# User-specific files
+settings.json
+.vscode/
+.idea/
+
+# Node/Web UI (ignore UI build artifacts at root level just in case)
+node_modules/
+ui-web/node_modules/
+ui-web/dist/
+ui-web/dist-electron/
+ui-web/release/
+ui-web/out/
+
+# Large binary files
+bin/ffmpeg.exe

@@ -1,0 +1,6 @@
+customtkinter
+faster-whisper
+tkinterdnd2
+psutil
+pynvml
+tkvideoplayer
